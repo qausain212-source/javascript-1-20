@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ch 17-20 Assignment</title>
+</head>
+
+<body>
+    <script>
+        // Q1: 
+        var multi = [[], []];
+        console.log("Q1:");
+        console.log(multi);
+
+        // Q2: 
+        var matrix = [
+            [0, 1, 2, 3],
+            [1, 0, 1, 2],
+            [2, 1, 0, 1]
+        ];
+        console.log("Q2:");
+        console.log(matrix[0] + "");
+        console.log(matrix[1] + "");
+        console.log(matrix[2] + "");
+
+        // Q3: 
+        console.log("Q3:");
+        for (var i = 1; i <= 10; i++) {
+            console.log(i);
+        }
+
+        // Q4: 
+        var tableNum = Number(prompt("Enter a number to show its multiplication table"));
+        var tableLength = Number(prompt("Enter length multiplication table"));
+        console.log("Q4:");
+        console.log("Multiplication table of " + tableNum);
+        console.log("Length " + tableLength);
+        for (var i = 1; i <= tableLength; i++) {
+            console.log(tableNum + " x " + i + " = " + tableNum * i);
+        }
+
+        // Q5: 
+        var fruits = ["apple", "banana", "mango", "orange", "strawberry"];
+        console.log("Q5:");
+        for (var i = 0; i < fruits.length; i++) {
+            console.log(fruits[i]);
+        }
+        for (var i = 0; i < fruits.length; i++) {
+            console.log("Element at index " + i + " is " + fruits[i]);
+        }
+
+        // Q6: 
+        console.log("Q6:");
+
+        var text = "";
+        for (var i = 1; i <= 15; i++) {
+            text = text + i + ", ";
+        }
+        console.log("Counting: " + text);
+
+        text = "";
+        for (var i = 10; i >= 1; i--) {
+            text = text + i + ", ";
+        }
+        console.log("Reverse counting: " + text);
+
+        text = "";
+        for (var i = 0; i <= 20; i = i + 2) {
+            text = text + i + ", ";
+        }
+        console.log("Even: " + text);
+
+        text = "";
+        for (var i = 1; i <= 19; i = i + 2) {
+            text = text + i + ", ";
+        }
+        console.log("Odd: " + text);
+
+        text = "";
+        for (var i = 2; i <= 20; i = i + 2) {
+            text = text + i + "k, ";
+        }
+        console.log("Series: " + text);
+
+        // Q7: 
+        var A = ["cake", "apple pie", "cookie", "chips", "patties"];
+        var order = prompt("Welcome to ABC Bakery. What do you want to order sir/ma'am?");
+        var found = false;
+        console.log("Q7:");
+        for (var i = 0; i < A.length; i++) {
+            if (order === A[i]) {
+                found = true;
+                console.log(order + " is available at index " + i + " in our bakery");
+                break;
+            }
+        }
+        if (found === false) {
+            console.log("We are sorry. " + order + " is not available in our bakery");
+        }
+
+        // Q8: 
+        var nums = [24, 53, 78, 91, 12];
+        var largest = nums[0];
+        for (var i = 1; i < nums.length; i++) {
+            if (nums[i] > largest) {
+                largest = nums[i];
+            }
+        }
+        console.log("Q8:");
+        console.log("Array items: " + nums);
+        console.log("The largest number is " + largest);
+
+        // Q9: 
+        var smallest = nums[0];
+        for (var i = 1; i < nums.length; i++) {
+            if (nums[i] < smallest) {
+                smallest = nums[i];
+            }
+        }
+        console.log("Q9:");
+        console.log("Array items: " + nums);
+        console.log("The smallest number is " + smallest);
+
+        // Q10: 
+        text = "";
+        for (var i = 5; i <= 100; i = i + 5) {
+            text = text + i + ", ";
+        }
+        console.log("Q10:");
+        console.log(text);
+    </script>
+</body>
+
+</html>
